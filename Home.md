@@ -5,7 +5,7 @@ Just a short script used to fire a straight projectile to hit a target moving on
 **How To Use:**
 Assign your **target** object any path and Initialize these variables.
 
-In the Create Event:
+In the Create Event **[Target]**:
 ```
 pathspeed_ = 3 // This is the speed you want you target to travel
 path_start(path_random, pathspeed_, path_action_stop, true) // path_random is the path ID
@@ -13,7 +13,13 @@ lengthofpath_ = path_get_length(path_random)
 faralong_ = 0
 faralongin0and1_ = 0
 ```
-In the Step Event:
+In the Step Event **[Target]**:
+```
+faralong_ += pathspeed_
+faralongin0and1_ = faralong_ / lengthofpath_
+```
+Call the script in any object you want to use to aim, for example **Turret** object.
+In the Step Event **[Turret]**:
 ```
 ```
 
