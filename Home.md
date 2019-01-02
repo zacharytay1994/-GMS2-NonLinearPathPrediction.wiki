@@ -21,6 +21,7 @@ faralongin0and1_ = faralong_ / lengthofpath_
 Call the script in any object you want to use to aim, for example **Turret** object.
 In the Step Event **[Turret]**:
 ```
+s_aim(target, 12) // 12 is the speed of your bullet, it can be anything, just make sure your bullet is travelling at that speed. target is your **[Target]** instance id.
 ```
 
 Progress Playlist from start to finish here:
