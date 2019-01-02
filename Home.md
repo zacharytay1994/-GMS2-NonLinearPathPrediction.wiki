@@ -3,6 +3,7 @@ Welcome to the -GMS2-NonLinearPathPrediction wiki!
 Just a short script used to fire a straight projectile to hit a target moving on a random non linear path! The script you will be looking for is s_aim!
 
 **How To Use:**
+
 Assign your **obj_target** any path and Initialize these variables.
 
 In the Create Event **obj_target**:
