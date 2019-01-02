@@ -24,7 +24,7 @@ In the Step Event **obj_turret**:
 ```
 s_aim(target, 12) 
 // 12 is the speed of your bullet, it can be anything,
-// just make sure your bullet is travelling at that speed.
+// just make sure your bullet will be travelling at that speed.
 // target is your obj_target instance id.
 ```
 
