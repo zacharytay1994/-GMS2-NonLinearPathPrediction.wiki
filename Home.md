@@ -18,6 +18,7 @@ In the Step Event **obj_target**:
 faralong_ += pathspeed_
 faralongin0and1_ = faralong_ / lengthofpath_
 ```
+
 Call the script in any object you want to use to aim, for example **obj_turret**.
 In the Step Event **obj_turret**:
 ```
@@ -27,7 +28,20 @@ s_aim(target, 12)
 // target is your obj_target instance id.
 ```
 
-Progress Playlist from start to finish here:
+When ready to fire, fire a bullet in the same direction as **obj_turret**, at determined speed.
+Example of creating a bullet **obj_bullet**:
+```
+inst = instance_create_layer(obj_turret.x, obj_turret.y, "Instances", obj_bullet)
+inst.direction = direction
+inst.speed = 12 // Speed 12 according to above example
+```
+
+**Pros:**
+Fast tracking, guesses with 100% certainty a single point to fire at. Can be called on many objects simultaneously.
+**Cons:**
+Not "real-time" tracking, does not sequentially check all potential points. Needs at least 2 steps to reacquire new target. 1st step to get estimate, 2nd step to lock on.
+
+**Progress/Demo Playlist from start to finish here:**
 https://www.youtube.com/playlist?list=PLbWFLXf_CnsE71YcjEEGqQQ5zf19fyWNl
 
 Check out my blog for more info among other things!
