@@ -42,7 +42,7 @@ Fast tracking, guesses with 100% certainty a single point to fire at. Can be cal
 **Cons:**
 Not "real-time" tracking, does not sequentially check all potential points. Needs at least 2 steps to reacquire new target. 1st step to get estimate, 2nd step to lock on.
 
-**Progress/Demo Playlist from start to finish here:**
+**Progress/Demo Playlist:**
 https://www.youtube.com/playlist?list=PLbWFLXf_CnsE71YcjEEGqQQ5zf19fyWNl
 
 Check out my blog for more info among other things!
